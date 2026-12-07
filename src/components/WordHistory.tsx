@@ -1,4 +1,5 @@
 import type { Player, WordMove } from '../types.js';
+import { onlineDictionaryLink } from '../services/dictionaryService.js';
 
 interface WordHistoryProps {
   history: WordMove[];
@@ -24,12 +25,20 @@ export default function WordHistory({ history, players, startingWord }: WordHist
       <ol className="history-list">
         {startingWord && (
           <li key="starting-word">
-            <span className="history-word word">{startingWord}</span> (starting word)
+            <span className="history-word word">
+              <a href={onlineDictionaryLink(startingWord)} target="_blank" rel="noopener noreferrer">
+                {startingWord}
+              </a>
+            </span> (starting word)
           </li>
         )}
         {history.map((move) => (
           <li key={`${move.turnNumber}-${move.word}`}>
-            <span className="history-word word">{move.word}</span> by {nameById.get(move.playerId)}
+            <span className="history-word word">
+              <a href={onlineDictionaryLink(move.word)} target="_blank" rel="noopener noreferrer">
+                {move.word}
+              </a>
+            </span> by {nameById.get(move.playerId)}
             {' — '}
             {move.isRepeat ? 'repeat' : 'new'}, +{move.points} {move.points === 1 ? 'point' : 'points'}
           </li>

@@ -85,6 +85,11 @@ export function parseDictionaryText(text: string): ParsedDictionary {
   return { words, wordsByLength, skippedCount };
 }
 
+export function onlineDictionaryLink(word: string): string {
+  // For example: https://www.dictionary.com/browse/welted
+  return `https://www.dictionary.com/browse/${encodeURIComponent(word)}`;
+}
+
 let state: DictionaryState = { status: 'idle', error: null, data: null };
 let loadedKey: DictionaryKey | null = null;
 let loadPromise: Promise<ParsedDictionary> | null = null;

@@ -4,6 +4,7 @@ import { rankPlayers } from '../game/gameReducer.js';
 import { getWordGraph } from '../services/pathfindingService.js';
 import type { GameState } from '../types.js';
 import WordHistory from './WordHistory.js';
+import { onlineDictionaryLink } from '../services/dictionaryService.js';
 
 interface GameResultsProps {
   state: GameState;
@@ -79,7 +80,11 @@ export default function GameResults({ state, onPlayAgain, onChangeLength, onMain
           <ol className="history-list">
             {suggestedPath.map((word, index) => (
               <li key={`${index}-${word}`}>
-                <span className="history-word word">{word}</span>
+                <span className="history-word word">
+                  <a href={onlineDictionaryLink(word)} target="_blank" rel="noopener noreferrer">
+                    {word}
+                  </a>
+                </span>
               </li>
             ))}
           </ol>
