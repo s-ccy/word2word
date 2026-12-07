@@ -11,7 +11,7 @@ function serveRootDictionaries(): Plugin {
     name: 'serve-root-dictionaries',
     configureServer(server) {
       for (const { file } of DICTIONARIES) {
-        server.middlewares.use(dictionaryUrl(file), (_req, res) => {
+        server.middlewares.use(dictionaryUrl(file, server.config.base), (_req, res) => {
           res.setHeader('Content-Type', 'text/plain; charset=utf-8');
           res.end(readFileSync(resolve(import.meta.dirname, dictionarySourceFile(file))));
         });

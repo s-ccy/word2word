@@ -1,3 +1,5 @@
+/// <reference types="vite/client" />
+
 export interface DictionaryOption {
   key: string;
   label: string;
@@ -38,8 +40,12 @@ export function getDictionaryOption(key: DictionaryKey): DictionaryOption {
   return option;
 }
 
-export function dictionaryUrl(file: string): string {
-  return `/${file}`;
+export function dictionaryUrl(
+  file: string,
+  base: string = import.meta.env?.BASE_URL ?? '/',
+): string {
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  return `${normalizedBase}${file}`;
 }
 
 export function dictionarySourceFile(file: string): string {
