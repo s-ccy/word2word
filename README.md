@@ -4,7 +4,11 @@ A browser word game built with React, TypeScript, and Vite. Players change one l
 
 **New here?** Read the [documentation index](./docs/README.md). To install Node.js and npm for the first time, start with [docs/support/install-node-and-npm.md](./docs/support/install-node-and-npm.md). New to TypeScript? See [docs/support/typescript.md](./docs/support/typescript.md).
 
-## Quick start
+## Preview
+
+You can try out the game hosted on GitHub Pages directly in your browser at the [Word2Word demo](https://s-ccy.github.io/word2word/)
+
+## Quick start with Building and Running
 
 You need Node.js 22 (LTS) or newer, which includes npm.
 
@@ -36,8 +40,6 @@ Platform-specific steps for [Windows](./docs/platforms/windows.md), [macOS](./do
 8. When the game ends, the results show the ranking, the winner (or a tie), each player's total time, and a suggested shortest path from the starting word to the target. You can play again, change the word length, or return to the menu.
 
 The starting word counts as used, so moving back to it scores as a repeat. Each player's time is counted only during their own turns.
-
-**Word length 16:** the 16-letter word list is very sparse, so a pair at the default minimum of 6 steps cannot be found. To keep 16-letter games playable, the game caps the minimum steps at 2 for that length. The cap is applied when a game starts, so the value you saved in Options is unchanged. Shorter lengths use your setting as entered.
 
 ## Options
 

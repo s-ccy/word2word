@@ -16,6 +16,11 @@ Choose the page that matches what you need:
 | Install Node.js and npm for the first time | [support/install-node-and-npm.md](./support/install-node-and-npm.md) |
 | Understand TypeScript (beginner guide) | [support/typescript.md](./support/typescript.md) |
 | Understand how TypeScript is compiled and its dependencies | [support/compiling-typescript.md](./support/compiling-typescript.md) |
+| Understand Node.js (beginner guide) | [support/nodejs.md](./support/nodejs.md) |
+| Understand npm and its commands (beginner guide) | [support/npm.md](./support/npm.md) |
+| Understand React (beginner guide) | [support/react.md](./support/react.md) |
+| Understand GitHub Pages and how the game is published | [support/github-pages.md](./support/github-pages.md) |
+| Understand GitHub Actions and the automated publish | [support/github-actions.md](./support/github-actions.md) |
 | Fix an error message | [support/troubleshooting.md](./support/troubleshooting.md) |
 
 New to programming? Start with [install Node.js and npm](./support/install-node-and-npm.md), then follow the guide for your system. The project is written in TypeScript; [what TypeScript is](./support/typescript.md) explains the file types you will see.
