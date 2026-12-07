@@ -30,6 +30,7 @@ function serveRootDictionaries(): Plugin {
 }
 
 export default defineConfig({
+  base: '/word2word/',
   plugins: [react(), serveRootDictionaries()],
   test: {
     environment: 'jsdom',
