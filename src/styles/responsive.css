@@ -1,0 +1,81 @@
+@media (max-width: 640px) {
+  .screen {
+    padding: 1rem;
+  }
+
+  .current-word {
+    font-size: 2rem;
+  }
+  .target-word {
+    font-size: 2rem;
+  }
+  .points-pool {
+    font-size: 1.5rem;
+  }
+  .turn-status {
+    font-size: 1.25rem;
+  }
+
+  .scoreboard,
+  .scoreboard table,
+  .scoreboard tbody,
+  .scoreboard tfoot,
+  .scoreboard tr,
+  .scoreboard th,
+  .scoreboard td {
+    display: block;
+  }
+
+  .scoreboard thead {
+      display: none;
+  }
+
+  .scoreboard th,
+  .scoreboard td {
+    border-bottom: none;
+    padding: 0 0.4rem;
+    text-align: left;
+  }
+
+  .scoreboard .cell-label {
+    display: inline-block;
+    padding-right: 0.5rem;
+  }
+
+  .scoreboard .time-cell {
+    padding-left: 1rem;
+    min-width: unset;
+  }
+  .scoreboard .score-cell {
+    padding-left: 1rem;
+    min-width: unset;
+    text-align: unset;
+  }
+  .scoreboard .moves-cell {
+    padding-left: 1rem;
+    min-width: unset;
+    text-align: unset;
+  }
+  .scoreboard .skips-cell {
+    padding-left: 1rem;
+    min-width: unset;
+    text-align: unset;
+  }
+
+
+  input[type="text"] {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .button {
+    flex: 1 1 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

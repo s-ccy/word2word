@@ -1,0 +1,319 @@
+.button {
+  font: inherit;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  min-height: 2.75rem;
+}
+
+.button:hover {
+  background: var(--surface-hover);
+  border-color: var(--surface-hover);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button--primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.button--primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.button--warning {
+  background: var(--warning);
+  border-color: var(--warning);
+  color: var(--warning-text);
+  font-weight: 600;
+}
+
+.button--warning:hover {
+  background: var(--warning-hover);
+  border-color: var(--warning-hover);
+}
+
+.button--small {
+  min-height: 2.25rem;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.9rem;
+}
+
+.word {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.menu-actions,
+.button-row,
+.inline-form,
+.roster-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+input[type="text"], input[type="number"]{
+  font: inherit;
+  padding: 0.5rem 0.7rem;
+  min-height: 2.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: var(--text);
+  min-width: 12rem;
+}
+
+.main-menu h2 {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  text-align: right;
+  font-size: 0.875rem; /* smaller font for the designer credit */
+  font-style: italic; /* emphasize the designer credit */
+  margin: 0; /* remove default margin for precise positioning */
+}
+.intro {
+  text-align: left;
+}
+
+.word-input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.inline-form label,
+.word-input label {
+  width: 100%;
+}
+
+.word-input-inputs {
+  display: flex;
+  flex-direction: row;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.word-input input[type="text"] {
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  flex: 1 1 auto;
+}
+
+.feedback {
+  margin: 0;
+  list-style: none;
+  padding: 0.5rem 0.5rem;
+}
+
+.feedback:empty {
+  display: none;
+}
+
+.error-list {
+  background: var(--danger);
+  border-radius: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  color: var(--danger-text);
+  margin: 0;
+  list-style: none;
+  padding: 0.5rem 1.25rem;
+}
+
+.field-group {
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  background: var(--surface);
+}
+
+.roster-list,
+.history-list,
+.help-list {
+  padding-left: 1.25rem;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.roster-item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.roster-computer {
+  font-style: italic;
+  color: var(--muted);
+}
+
+.length-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+  gap: 0.6rem;
+}
+
+.length-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.length-button__number {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.length-button__count {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.start-game {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.game-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.game-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.status-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+}
+
+.status-panel h2 {
+  font-size: 1rem;
+  margin: 0;
+  color: var(--muted);
+}
+
+.current-main-status {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 1rem;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.current-word {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  margin: 0.25rem 0;
+  text-transform: uppercase;
+}
+
+.target-word {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  margin: 0.25rem 0;
+  text-transform: uppercase;
+}
+.points-pool {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0.25rem 0;
+}
+.turn-status {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0.25rem 0;
+}
+
+.scoreboard {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.scoreboard caption {
+  text-align: left;
+  font-weight: 600;
+  padding-bottom: 0.4rem;
+  font-size: 1.5rem;
+  display: inline-block;
+}
+
+.scoreboard thead,
+.scoreboard tbody,
+.scoreboard tfoot {
+  background: var(--surface);
+}
+
+.scoreboard th,
+.scoreboard td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+
+.scoreboard tr.is-current {
+  font-weight: 700;
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
+}
+
+.scoreboard .cell-label {
+  display: none;
+}
+
+.scoreboard .time-cell {
+  min-width: 6rem;
+}
+.scoreboard .score-cell {
+  min-width: 4rem;
+  text-align: center;
+}
+.scoreboard .moves-cell {
+  min-width: 4rem;
+  text-align: center;
+}
+.scoreboard .skips-cell {
+  min-width: 4rem;
+  text-align: center;
+}
+
+.history-word {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.results-winner {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
